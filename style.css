@@ -1,0 +1,94 @@
+body {
+    background-color: black;
+}
+
+.logo-backround {
+    background-color: black;
+    width: 100%;
+    height: 50px;
+}
+
+.container-logo-backround {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-family: "Archivo Black", sans-serif;
+}
+
+p {
+    color: gray;
+    font-family: "Science Gothic", sans-serif;
+    transition: 0.4 ease;
+}
+
+.navigation-background {
+    width: 40%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+p:hover {
+    color: white;
+} 
+
+main {
+    display: flex;
+    justify-content: space-around;
+}
+
+.card-1 {
+    position: relative;
+    bottom: -80px;
+    background-color: rgb(43, 43, 43);
+    width: 350px;
+    height: 170px;
+    border-radius: 20px;
+    border: 2px solid gray;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-2 {
+    position: relative;
+    bottom: -80px;
+    background-color: rgb(43, 43, 43);
+    width: 350px;
+    height: 280px;
+    border-radius: 20px;
+    border: 2px solid gray;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-me {
+    position: relative;
+    font-family: "Archivo Black", sans-serif;
+    color: rgb(134, 0, 0);
+    position: relative;
+    left: 30px;
+}
+
+li {
+    font-family: "Roboto", sans-serif;
+    color: gray;
+}
+
+li:hover {
+    color: white;
+}
+
+.b {
+    color: gray;
+    cursor: pointer;
+}
+
+.email {
+    font-family: "Archivo Black", sans-serif;
+    margin-left: 30px;
+    color: white; 
+}
